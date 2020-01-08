@@ -7,6 +7,7 @@ Deliverables
 Journals
 * [Dane's Journal](https://github.com/dkbramble/studique/wiki/Dane's-Journal)
 * [Luke's Journal](https://github.com/dkbramble/studique/wiki/Luke's-Journal)
+* [Jesse's Journal](https://github.com/dkbramble/studique/wiki/Jesse's-Journal)
 
 Miscellaneous
 
