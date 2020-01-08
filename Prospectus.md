@@ -5,7 +5,7 @@
 
 ### Anticipation of Growth Areas
 
-**Jesse D:** I have minimal experience creating web API’s, by creating and using this technology in our project I will gain valuable knowledge.  Although I have experience creating websites with VueJS, I have very little experience using React.  By using that framework I will relevant experience on the most popular javascript framework.
+**Jesse D:** I have minimal experience creating web API’s, by creating and using this technology in our project I will gain valuable knowledge.  Although I have experience creating websites with VueJS, I have very little experience using React.  By using that framework I will gain relevant experience on the most popular javascript framework.
 
 
  ## Project Description
