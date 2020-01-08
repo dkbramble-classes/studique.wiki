@@ -3,6 +3,7 @@ Home
 Final Deliverables
 
 Deliverables
+* [Prospectus](https://github.com/dkbramble/studique/wiki/Prospectus)
 
 Journals
 * [Dane's Journal](https://github.com/dkbramble/studique/wiki/Dane's-Journal)
