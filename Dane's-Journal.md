@@ -13,4 +13,4 @@ I watched the Git and Zenhub Videos on Canvas and read through the notes for nex
 
 I met with the group and further discussed our plans for realistic project goals. We also wrote most of the prospectus and discussed plans for future meetings. 
 
-## Total: 2 Hours
+## Total: 4.5 Hours
