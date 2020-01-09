@@ -25,6 +25,27 @@
 Many students can spend too much time searching for answers on the internet when their peers and professors have more specific and accurate answers. In addition, information about departments around universities is not always easy to find. _NAME_ aims to solve this problem. It gets students answers when they need them. When using the Studique platform, students will be able to ask questions about class, social life, and university life. It hosts a question board where students can tag questions to be filtered and searched by their peers, and answered by one another. 
 
 ### Description of Intended Features/Backlog
+
+**Core Features**
+
+1. Allow users to create, read, comment, and vote on question and answer cards.
+
+2. Allow user creation, authentication, and management for both students and teacher accounts.
+
+3. Provide a search function for users to find posts.
+
+4. Use a Firebase database to store user posts and information.
+
+5. Node.js backend API connection (manages queries to/from front-end and manages database contents).
+
+**Optional Features / Stretch Goals**
+
+1. Provide class-specific pages so users can find answers applicable to them.
+
+2. Allow users to sort questions/answers based on certain criteria (upvotes, most recent, etc.).
+
+3. Provide a simple chat feature for users to ask other users with private follow-up questions.
+
 ### Anticipated Platform / Tooling
 
 * Frontend development will be completed with either Google Flutter or React
