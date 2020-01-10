@@ -22,7 +22,7 @@
  ## Project Description
 ### Background
 
-Many students can spend too much time searching for answers on the internet when their peers and professors have more specific and accurate answers. In addition, information about departments around universities is not always easy to find. _NAME_ aims to solve this problem. It gets students answers when they need them. When using the Studique platform, students will be able to ask questions about class, social life, and university life. It hosts a question board where students can tag questions to be filtered and searched by their peers, and answered by one another. 
+Many students can spend too much time searching for answers on the internet when their peers and professors have more specific and accurate answers. In addition, information about departments around universities is not always easy to find. _NAME_ aims to solve this problem. It gets students answers when they need them. When using the Studique platform, students will be able to ask questions about class, social, and university life. It hosts a question board where students can tag questions to be filtered, searched, and answered by their university's peers, faculty, and staff.
 
 ### Description of Intended Features/Backlog
 
