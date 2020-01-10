@@ -6,6 +6,6 @@ Created journal, planned initial meeting with team, updated slack and GitHub pro
 Met with team to discuss initial features and start on the Prospectus.
 
 **1/9/2020 (1 hour)**
-Finished draft of prospectus and went through posted tutorials. 
+Finished draft of prospectus and watched Git tutorial. 
 
 ### Total Time: 4 hours
