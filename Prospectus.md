@@ -7,16 +7,16 @@
 
 **Dane B:** Dane is a computer science major with a minor in information security. Dane is currently planning on joining the Mobile Application Development team at OST after graduation as a front end developer and hopes to become a consultant in the future. Through his internships at Steelcase and OST, Dane has gained experience with SAP, Python, C#, JS, and Kotlin. Grand Valley has also provided Dane with experiences with C, C++, and Java.
 
-
+**Luke B:** Luke is a computer science major with a mathematics minor. He is currently participating in a part time internship at Gentex and is looking for a full time position for the coming Spring. He is pursuing a variety of different positions for the coming spring including embedded software development and web app consultancy. During his internships at Gentex and in a previous summer at Blue Medora, Luke has gained experience using a vast array of C++ techniques in adding large features to a library, creating and implementing Ruby gems, working with API’s through JSON objects in Typescript, and editing Kotlin Data Provider metrics. He has also learned aspects of parallelization(OpenMP, Java Streams, CUDA etc.), Java, and Python through classwork and research with Dr. Trefftz. 
 ### Anticipation of Growth Areas
 
 **Jesse D:** I have minimal experience creating web API’s, by creating and using this technology in our project I will gain valuable knowledge.  Although I have experience creating websites with VueJS, I have very little experience using React.  By using that framework I will gain relevant experience on the most popular javascript framework.
 
 **Kelly H:** I’d like to become a full-stack developer specializing in front-end frameworks and having the ability to work with backend frameworks, as well. With this in mind, I would really like to learn a new frontend framework whether that’s Flutter or React. I would like to become more proficient with routing pages and learning about the creation of pages with those because I mostly work on revisions of existing pages at my current internship. I would also like to get a little bit of experience working with Firebase during the project, hopefully working with NodeJS for the API. 
 
-
 **Dane B:** I have little experience with developing web apps, so I will have to learn more about React, Flutter, and other frameworks to make a quality product. I also want more experience with implementing software design patterns such as Model-View-ViewModel, as they are commonly used where I currently work. These will be new but reasonable challenges for me to tackle during the development of this product.
 
+**Luke B:** I have never worked on any sort of major application, either web or mobile. Due to this, part of the initial learning process is learning about the tools and techniques needed for creating various applications. Specifically, I hope to gain some experience using common backend web application programming frameworks like Node.js. Additionally, I’ve had experience in class with performing queries on SQL databases, but I’ve never implemented or interacted with a database in a software program. This might involve gaining experience with Firebase or another database tool.
 
 
  ## Project Description
