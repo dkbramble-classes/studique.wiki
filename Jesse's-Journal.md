@@ -14,7 +14,7 @@ Reviewed our rough draft of the prospectus and made some changes.
 
 ### 01/13/2020 (3 Hour):
 
-Re watched the Git and Zenhub Tutorials as well as researched good tools and technologies to use on our project.
+Re watched the Git and Zenhub Tutorials as well as researched good tools and technologies to use on our project. Also previewed the notes for today and went to class.
  
 
 ## Total: 8 Hours
