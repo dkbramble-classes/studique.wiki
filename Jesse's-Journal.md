@@ -16,8 +16,8 @@ Reviewed our rough draft of the prospectus and made some changes.
 
 Re watched the Git and Zenhub Tutorials as well as researched good tools and technologies to use on our project. Also previewed the notes for today and went to class.
 
-### 01/15/2020 (2 Hour):
+### 01/15/2020 (2.5 Hour):
 
-Meeting with capstone group to review the prospectus before turning it in.  Will also be discussing feasibility and looking at potential technologies that we will be using on this project.
+Meeting with capstone group to review the prospectus before turning it in.  Will also be discussing feasibility and looking at potential technologies that we will be using on this project. Also attended lecture today.
 
-## Total: 11 Hours
+## Total: 11.5 Hours
