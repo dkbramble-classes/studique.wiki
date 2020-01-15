@@ -12,9 +12,12 @@ Created journal and went through Zenhubs tutorials and videos. Also worked on th
 
 Reviewed our rough draft of the prospectus and made some changes.
 
-### 01/13/2020 (3 Hour):
+### 01/13/2020 (4 Hour):
 
 Re watched the Git and Zenhub Tutorials as well as researched good tools and technologies to use on our project. Also previewed the notes for today and went to class.
- 
 
-## Total: 8 Hours
+### 01/15/2020 (2 Hour):
+
+Meeting with capstone group to review the prospectus before turning it in.  Will also be discussing feasibility and looking at potential technologies that we will be using on this project.
+
+## Total: 11 Hours
