@@ -13,4 +13,8 @@ I watched the Git and Zenhub Videos on Canvas and read through the notes for nex
 
 I met with the group and further discussed our plans for realistic project goals. We also wrote most of the prospectus and discussed plans for future meetings. 
 
-## Total: 4.5 Hours
+### 01/15/2020 (2.5 Hours):
+
+I met with the group and divided our roles for the feasibility report and decided who would research what. We also made some decisions on what tools we would use and made more plans for future meetings. I later set up our Gitflow configuration and messed with Postman settings.
+
+## Total: 7 Hours
