@@ -9,6 +9,6 @@ Met with team to discuss initial features and start on the Prospectus.
 Finished draft of prospectus and watched Git tutorial. 
 
 **1/15/2020 (3 hours)**
-Met with group to review the prospectus and divide work for the feasibility report. Started looking for tutorials on Node.js and Firebase. 
+Met with group to review the prospectus and divide work for the feasibility report. Started looking for tutorials on Node.js and Firebase. Viewed the Zenhub tutorial.
 
 ### Total Time: 7 hours
