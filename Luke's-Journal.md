@@ -8,4 +8,7 @@ Met with team to discuss initial features and start on the Prospectus.
 **1/9/2020 (1 hour)**
 Finished draft of prospectus and watched Git tutorial. 
 
-### Total Time: 4 hours
+**1/15/2020 (3 hours)**
+Met with group to review the prospectus and divide work for the feasibility report. Started looking for tutorials on Node.js and Firebase. 
+
+### Total Time: 7 hours
