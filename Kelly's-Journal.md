@@ -13,5 +13,3 @@ Watched the ZenHub tutorial this morning. Before class, met with the group to di
 
 ### 1/20/2020 (2 hours): 
 Created some low fidelity wireframes for the website. Looked at feasibility requirements.
-
-## Total: 13 Hours
