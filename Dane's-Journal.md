@@ -17,4 +17,8 @@ I met with the group and further discussed our plans for realistic project goals
 
 I met with the group and divided our roles for the feasibility report and decided who would research what. We also made some decisions on what tools we would use and made more plans for future meetings. I later set up our Gitflow configuration and messed with Postman settings.
 
-## Total: 7 Hours
+### 01/21/2020 (4 Hours):
+
+I downloaded and experimented with both Visual Studio and Postman. I also created some sample pull requests to test the Gitflow process using GitKraken and GitHub. I then went through a few Pluralsight classes on Node.js to get a feel for the framework.
+
+## Total: 11 Hours
