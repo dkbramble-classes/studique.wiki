@@ -20,6 +20,9 @@ Re watched the Git and Zenhub Tutorials as well as researched good tools and tec
 
 Meeting with capstone group to review the prospectus before turning it in.  Will also be discussing feasibility and looking at potential technologies that we will be using on this project. Also attended lecture today.
 
+### 01/22/2020 (2.5 Hour):
+
+Met with Capstone group and Professor Engelsma. Worked on feasibility and the beginnings of the project.
 
 
-## Total: 13.5 Hours
+## Total: 15.5 Hours
