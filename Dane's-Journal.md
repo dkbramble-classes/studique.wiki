@@ -21,4 +21,8 @@ I met with the group and divided our roles for the feasibility report and decide
 
 I downloaded and experimented with both Visual Studio and Postman. I also created some sample pull requests to test the Gitflow process using GitKraken and GitHub. I then went through a few Pluralsight classes on Node.js to get a feel for the framework.
 
+### 01/22/2020 (4.5 Hours):
+
+We met with Professor Engelsma to review our Prospectus. I then worked with the team on writing the feasibility report and created a diagram for the system organization section. 
+
 ## Total: 11 Hours
