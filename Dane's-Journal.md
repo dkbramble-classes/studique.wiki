@@ -25,4 +25,4 @@ I downloaded and experimented with both Visual Studio and Postman. I also create
 
 We met with Professor Engelsma to review our Prospectus. I then worked with the team on writing the feasibility report and created a diagram for the system organization section. 
 
-## Total: 11 Hours
+## Total: 15.5 Hours
