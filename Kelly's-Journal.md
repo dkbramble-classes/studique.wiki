@@ -11,5 +11,11 @@ This certifies that I have completed the assigned github reading / exercises.
 ### 01/15/2020 (6 Hours):
 Watched the ZenHub tutorial this morning. Before class, met with the group to discuss the finished prospectus. After class, met with the group to go over our next steps. After the meeting, I completed a React tutorial. 
 
-### 1/20/2020 (2 hours): 
-Created some low fidelity wireframes for the website. Looked at feasibility requirements.
+### 1/20/2020 (1 hour): 
+Started some low fidelity wireframes for the website. Looked at feasibility requirements.
+
+### 1/21/2020 (6 hours): 
+Finished the wireframes on draw.io and worked on that section to the Feasibility study. Wrote about the code organization. Met with the team and helped with technical decisions. 
+
+### 1/22/2020 (1 hour): 
+Finished wireframe section in Feasibility study. 
