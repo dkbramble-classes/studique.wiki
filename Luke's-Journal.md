@@ -11,4 +11,10 @@ Finished draft of prospectus and watched Git tutorial.
 **1/15/2020 (3 hours)**
 Met with group to review the prospectus and divide work for the feasibility report. Started looking for tutorials on Node.js and Firebase. Viewed the Zenhub tutorial.
 
-### Total Time: 7 hours
+**1/20/2020 (1 hour)**
+Started React tutorial.
+
+**1/22/2020 (6 hours)**
+Met with professor to review prospectus. Continued research for feasibility report through doing React and Firebase tutorials. 
+
+### Total Time: 14 hours
