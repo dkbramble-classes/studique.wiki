@@ -19,3 +19,6 @@ Finished the wireframes on draw.io and worked on that section to the Feasibility
 
 ### 1/22/2020 (1 hour): 
 Finished wireframe section in Feasibility study. 
+
+### 1/24/2020 (3 hours): 
+Worked with team to finish Feasibility study and presentation. 
