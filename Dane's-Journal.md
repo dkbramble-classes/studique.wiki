@@ -25,4 +25,12 @@ I downloaded and experimented with both Visual Studio and Postman. I also create
 
 We met with Professor Engelsma to review our Prospectus. I then worked with the team on writing the feasibility report and created a diagram for the system organization section. 
 
-## Total: 15.5 Hours
+### 01/23/2020 (2 Hours):
+
+I researched methods for search bar functions in React / Google Firebase.
+
+### 01/24/2020 (4.5 Hours):
+
+I met with the group to finish the Feasibility Report. I also converted the entire report from the Google Doc to markdown, which required some problem solving in order to get the pictures on to the wiki.
+
+## Total: 22 Hours
