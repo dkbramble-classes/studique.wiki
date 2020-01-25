@@ -1,4 +1,3 @@
-# Feasibility Study
 ## Team Studique
 Luke Bassett, Dane Bramble, Jesse David, Kelly Hancox
 
