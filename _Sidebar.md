@@ -4,6 +4,7 @@ Final Deliverables
 
 Deliverables
 * [Prospectus](https://github.com/dkbramble/studique/wiki/Prospectus)
+* [Feasibility Study](https://github.com/dkbramble/studique/wiki/Feasibility-Study)
 
 Journals
 * [Dane's Journal](https://github.com/dkbramble/studique/wiki/Dane's-Journal)
