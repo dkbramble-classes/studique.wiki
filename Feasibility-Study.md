@@ -37,6 +37,7 @@ _Figure 2: System Organization of Studique_
 ## Non-Trivial Requirements
 ### Web Application Front End
 **Front Page**
+
 Just like Stack Overflow, we want to encourage users to first look for questions that have already been asked instead of duplicating questions. For this reason, we want to create a Google-like front page for students and professors to access the website.
 <kbd>
 <img src="https://github.com/dkbramble/studique/blob/wiki-assets/Feasibility%20Study/wireframe1.png" border="10">
