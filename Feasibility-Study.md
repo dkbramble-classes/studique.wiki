@@ -14,6 +14,10 @@ For this project, the entire backend will be managed using Google Firebase.  By 
 ## Code Repository Organization
 The code for this project will be hosted on a public GitHub repository. The node modules and frontend React code will be held here. There are two common file structures for React, grouping by feature and grouping by filetype. We decided to group by feature within the src folder and a picture of the beginning of our workspace is below (Figure 1).
 
+<img width="293" height="696" src="https://github.com/dkbramble/studique/blob/wiki-assets/Feasibility%20Study/File-tree.png">
+
+_Figure 1: Project Tree Structure_
+
 ## Preliminary Database Structure
 The database will rely on two main tables: users and questions. The users table will track various information and permissions. The questions table will host data for the questions, corresponding comments, user interactions, and other metadata. The questions table will rely on a sub-table that will store details regarding the comments/answers of other users. The questions table will also rely on the users table to track the UserID of the individuals who asked/answered questions. 
 
@@ -24,10 +28,21 @@ _QuestionDetails(Question ID, Question Text, UserID, Username, (CommentDetails(C
 ## System Organization
 The overall system organization of Studique is rather simple, with the complexities coming from the execution and design of the front end experience. A user (either a student or faculty) will use a computer to interact with the React front end. Google Firebase will act as both the database and server for the project and will work with the React front end and the Node.js webhooks to handle routing and data management (Figure 2).
 
+<kbd>
+[[https://github.com/dkbramble/studique/blob/wiki-assets/Feasibility%20Study/Sys-Org.png]]
+</kbd>
+
+_Figure 2: System Organization of Studique_
+
 ## Non-Trivial Requirements
 ### Web Application Front End
 **Front Page**
 Just like Stack Overflow, we want to encourage users to first look for questions that have already been asked instead of duplicating questions. For this reason, we want to create a Google-like front page for students and professors to access the website.
+<kbd>
+<img src="https://github.com/dkbramble/studique/blob/wiki-assets/Feasibility%20Study/wireframe1.png" border="10">
+</kbd>
+
+_Figure 3: Front Page Wireframe_
 
 **Question List/ Home screen**
 
@@ -35,21 +50,63 @@ After students search for a question or a keyword, they can arrive at one of two
 
 The second outcome is that no questions are found through the search and the users are simply given the option to ask a new one.
 
+<kbd>
+<img src="https://github.com/dkbramble/studique/blob/wiki-assets/Feasibility%20Study/wireframe2.png" border="1">
+</kbd>
+
+_Figure 4: Question List Wireframe_
+
+<kbd>
+<img src="https://github.com/dkbramble/studique/blob/wiki-assets/Feasibility%20Study/wireframe3.png" border="1">
+</kbd>
+
+_Figure 5: No Question Found Wireframe_
+
 **Ask a Question**
 
 The Ask a Question card expands into something like creating a Facebook post where users can tag classes and other tags onto the question and submit it. 
+
+<kbd>
+<img src="https://github.com/dkbramble/studique/blob/wiki-assets/Feasibility%20Study/wireframe4.png" border="1">
+</kbd>
+
+_Figure 6: Ask a Question Wireframe_
 
 **Question Card**
 
 The question card expands when either the “Respond” or “+2 answers” links are clicked. It will expand so the user can see any answers and add to the answers with a response.
 
+<kbd>
+<img src="https://github.com/dkbramble/studique/blob/wiki-assets/Feasibility%20Study/wireframe5.png" border="1">
+</kbd>
+
+_Figure 7: Question Card Wireframe_
+
 **Profile page**
 
 The profile page will simply show statistics for the user. As a stretch goal, it will include the questions that this user has asked. 
 
+<kbd>
+<img src="https://github.com/dkbramble/studique/blob/wiki-assets/Feasibility%20Study/wireframe6.png" border="1">
+</kbd>
+
+_Figure 8: Profile Page Wireframe_
+
 **Login/Sign up page**
 
 For many institutions, the login page will actually be the school’s login page. However, for this prototype, we are creating a simple login and sign up screen to add users to the database. 
+
+<kbd>
+<img src="https://github.com/dkbramble/studique/blob/wiki-assets/Feasibility%20Study/wireframe7.png" border="1">
+</kbd>
+
+_Figure 9: Log In Wireframe_
+
+<kbd>
+<img src="https://github.com/dkbramble/studique/blob/wiki-assets/Feasibility%20Study/wireframe8.png" border="1">
+</kbd>
+
+_Figure 9: Sign Up Wireframe_
 
 ### User Creation / Authentication
 Built-in Firebase features for user creation, validation, and authentication will be used to manage new and returning users. Studique aims to provide a space in which users from the same universities can interact, which require user management that Firebase natively provides. Firebase also provides options for logging in using Google and social media accounts, which can be used for ease and for organizing individual university spaces. A filter will be placed so that only emails that belong to the university can create an account and interact with the student body and faculty.
