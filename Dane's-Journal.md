@@ -33,4 +33,8 @@ I researched methods for search bar functions in React / Google Firebase.
 
 I met with the group to finish the Feasibility Report. I also converted the entire report from the Google Doc to markdown, which required some problem solving in order to get the pictures on to the wiki.
 
-## Total: 22 Hours
+### 01/25/2020 (1.5 Hours):
+
+I created the user stories based on our feasibility study and updated zenhub to track our sprints.
+
+## Total: 23.5 Hours
