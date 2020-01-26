@@ -24,5 +24,8 @@ Meeting with capstone group to review the prospectus before turning it in.  Will
 
 Met with Capstone group and Professor Engelsma. Worked on feasibility and the beginnings of the project.
 
+### 01/24/2020 (5 Hour):
 
-## Total: 15.5 Hours
+Met with Capstone group finalized Feasability study and first two sprints.
+
+## Total: 20.5 Hours
