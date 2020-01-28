@@ -26,6 +26,10 @@ Met with Capstone group and Professor Engelsma. Worked on feasibility and the be
 
 ### 01/24/2020 (5 Hour):
 
-Met with Capstone group finalized Feasability study and first two sprints.
+Met with Capstone group finalized Feasibility study and first two sprints.
 
-## Total: 20.5 Hours
+### 01/27/2020 (2 Hour):
+
+Met with Capstone team to review slideshow and presented feasibility study.
+
+## Total: 22.0 Hours
