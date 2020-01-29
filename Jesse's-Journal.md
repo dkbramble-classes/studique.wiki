@@ -36,5 +36,9 @@ Met with Capstone team to review slideshow and presented feasibility study.
 
 Worked on cloning github repo and beginning my first ticket
 
+### 01/29/2020 (4.5 Hour):
 
-## Total: 23.0 Hours
+Created the initial look for the sign in and sign up pop up components. Will begin working on this later.
+
+
+## Total: 27.5 Hours
