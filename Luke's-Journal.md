@@ -20,4 +20,7 @@ Met with professor to review prospectus. Continued research for feasibility repo
 **1/24/2020 (5 Hours)**
 Met with team to continue research into Feasibility report. Continued research and tutorials.
 
-### Total Time: 19 hours
+**1/27/2020 (2 Hours)**
+Met with team to cover Feasibility report and presentation and continued Firebase research.
+
+### Total Time: 21 hours
