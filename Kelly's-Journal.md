@@ -22,3 +22,9 @@ Finished wireframe section in Feasibility study.
 
 ### 1/24/2020 (3 hours): 
 Worked with team to finish Feasibility study and presentation. 
+
+### 1/27/2020 (2 hours): 
+Met with group beforehand to go over Feasibility and presented.
+
+### 1/29/2020 (3 hours): 
+Worked on adding Bootstrap.
