@@ -40,4 +40,7 @@ I created the user stories based on our feasibility study and updated Zenhub to 
 ### 01/27/2020 (3 Hours):
 I practiced my section for the feasibility presentation, had class, and did more research into React and Redux.
 
-## Total: 27 Hours
+### 01/27/2020 (3 Hours):
+I did some research on implementation for Algolia and did more research on how to make react pages for the front page.
+
+## Total: 30 Hours
