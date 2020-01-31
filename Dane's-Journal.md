@@ -43,4 +43,10 @@ I practiced my section for the feasibility presentation, had class, and did more
 ### 01/27/2020 (3 Hours):
 I did some research on implementation for Algolia and did more research on how to make react pages for the front page.
 
-## Total: 30 Hours
+### 01/30/2020 (3 Hours):
+I started the bast creation of the front page while creating styles for common styles.
+
+### 01/31/2020 (2 Hours):
+I continued creating the front page and improving the visual design.
+
+## Total: 35 Hours
