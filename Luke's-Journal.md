@@ -23,4 +23,6 @@ Met with team to continue research into Feasibility report. Continued research a
 **1/27/2020 (2 Hours)**
 Met with team to cover Feasibility report and presentation and continued Firebase research.
 
-### Total Time: 21 hours
+**1/29/2020 (3.5 Hours)** 
+Worked on initializing Firebase test data and initialized event functions. 
+### Total Time: 24.5 hours
