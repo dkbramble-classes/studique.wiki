@@ -40,5 +40,9 @@ Worked on cloning github repo and beginning my first ticket
 
 Created the initial look for the sign in and sign up pop up components. Will begin working on this later.
 
+### 02/01/20202 (1 Hour):
 
-## Total: 27.5 Hours
+Worked on the sign-in and sign-up pages.
+
+
+## Total: 28.5 Hours
