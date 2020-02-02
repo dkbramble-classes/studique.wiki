@@ -28,3 +28,6 @@ Met with group beforehand to go over Feasibility and presented.
 
 ### 1/29/2020 (3 hours): 
 Worked on adding Bootstrap.
+
+### 1/31/2020 (3 hours): 
+Still adding Bootstrap and creating pages.
