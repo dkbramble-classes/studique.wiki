@@ -25,4 +25,10 @@ Met with team to cover Feasibility report and presentation and continued Firebas
 
 **1/29/2020 (3.5 Hours)** 
 Worked on initializing Firebase test data and initialized event functions. 
-### Total Time: 24.5 hours
+
+**2/01/2020 (1 Hour)**
+Continued React tutorial
+
+**2/02/2020 (2.5 Hours)**
+Finished initializing database and worked on creating base Webhooks.
+### Total Time: 28 hours
