@@ -49,4 +49,7 @@ I started the bast creation of the front page while creating styles for common s
 ### 01/31/2020 (2 Hours):
 I continued creating the front page and improving the visual design.
 
-## Total: 35 Hours
+### 01/31/2020 (3 Hours):
+Beginning setup code for Algolia and code review for Luke and Jesse.
+
+## Total: 38 Hours
