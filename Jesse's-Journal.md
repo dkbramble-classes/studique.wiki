@@ -48,5 +48,10 @@ Worked on the sign-in and sign-up pages.
 
 Worked on styling for sign-in and sign-up pages.
 
+### 02/03/2020 (3.5 Hour):
 
-## Total: 31.0 Hours
+Looking into using something other than ReactJs-popup.  
+Modal's appear useful but are hard to implement on their own.
+
+
+## Total: 34.5 Hours
