@@ -31,3 +31,6 @@ Worked on adding Bootstrap.
 
 ### 1/31/2020 (3 hours): 
 Still adding Bootstrap and creating pages.
+
+### 2/4/2020 (3 hours): 
+Edited index file to include correct css file and worked on creating a gitignore and fixing merge conflicts
