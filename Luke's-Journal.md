@@ -31,4 +31,8 @@ Continued React tutorial
 
 **2/02/2020 (2.5 Hours)**
 Finished initializing database and worked on creating base Webhooks.
-### Total Time: 28 hours
+
+**2/05/2020 (4.5 Hours)**
+Continued working on UI WebHook display and met with group to discuss coming Sprints.
+
+### Total Time: 32.5 hours
