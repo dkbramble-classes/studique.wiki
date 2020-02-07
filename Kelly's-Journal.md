@@ -34,3 +34,6 @@ Still adding Bootstrap and creating pages.
 
 ### 2/4/2020 (3 hours): 
 Edited index file to include correct css file and worked on creating a gitignore and fixing merge conflicts
+
+### 2/5/2020 (2 hours): 
+Met with group to cover the next sprints and write the sprint report
