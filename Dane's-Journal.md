@@ -44,18 +44,18 @@ I practiced my section for the feasibility presentation, had class, and did more
 I did some research on implementation for Algolia and did more research on how to make react pages for the front page.
 
 ### 01/30/2020 (3 Hours):
-I started the bast creation of the front page while creating styles for common styles.
+I started the bast creation of the front page while creating styles for common components.
 
 ### 01/31/2020 (2 Hours):
 I continued creating the front page and improving the visual design.
 
-### 02/2/2020 (3 Hours):
+### 02/2/2020 (2 Hours):
 Beginning setup code for Algolia and code review for Luke and Jesse.
 
-### 02/5/2020 (3.5 Hours):
+### 02/5/2020 (3 Hours):
 Met with the team to plan out our future sprints, and began implementing Algolia search functions.
 
-### 02/6/2020 (3.5 Hours):
+### 02/6/2020 (3 Hours):
 Continued working on getting Algolia to sync with Firebase and to get the data to display.
 
-## Total: 45 Hours
+## Total: 43 Hours
