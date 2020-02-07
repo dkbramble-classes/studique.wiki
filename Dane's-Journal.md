@@ -52,4 +52,10 @@ I continued creating the front page and improving the visual design.
 ### 02/2/2020 (3 Hours):
 Beginning setup code for Algolia and code review for Luke and Jesse.
 
-## Total: 38 Hours
+### 02/5/2020 (3.5 Hours):
+Met with the team to plan out our future sprints, and began implementing Algolia search functions.
+
+### 02/6/2020 (3.5 Hours):
+Continued working on getting Algolia to sync with Firebase and to get the data to display.
+
+## Total: 45 Hours
