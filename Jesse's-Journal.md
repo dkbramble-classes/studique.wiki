@@ -53,5 +53,9 @@ Worked on styling for sign-in and sign-up pages.
 Looking into using something other than ReactJs-popup.  
 Modal's appear useful but are hard to implement on their own.
 
+### 02/05/2020 (2.0 Hour):
 
-## Total: 34.5 Hours
+Met with capstone team to discuss current and future sprints and finished my first ticket.
+
+
+## Total: 36.5 Hours
