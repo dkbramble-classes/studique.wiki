@@ -38,4 +38,7 @@ Continued working on UI WebHook display and met with group to discuss coming Spr
 **2/07/2020 (5 Hours)**
 Played with the firebase database SDK features and started testing CI deployment.
 
-### Total Time: 37.5 hours
+**02/08/2020 (2 Hours)**
+Finished GitHub workflow CI and continued to debug error with deployment to Firebase.
+
+### Total Time: 39.5 hours
