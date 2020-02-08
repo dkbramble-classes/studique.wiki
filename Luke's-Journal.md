@@ -35,4 +35,7 @@ Finished initializing database and worked on creating base Webhooks.
 **2/05/2020 (4.5 Hours)**
 Continued working on UI WebHook display and met with group to discuss coming Sprints.
 
-### Total Time: 32.5 hours
+**2/07/2020 (5 Hours)**
+Played with the firebase database SDK features and started testing CI deployment.
+
+### Total Time: 37.5 hours
