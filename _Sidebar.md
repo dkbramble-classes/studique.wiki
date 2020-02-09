@@ -6,6 +6,7 @@ Deliverables
 * [Prospectus](https://github.com/dkbramble/studique/wiki/Prospectus)
 * [Feasibility Study](https://github.com/dkbramble/studique/wiki/Feasibility-Study)
 * [Feasibility Study Presentation](https://github.com/dkbramble/studique/wiki/Feasibility-Study-Presentation)
+* [Sprint 1 Report](https://github.com/dkbramble/studique/wiki/Sprint-1-Report)
 
 Journals
 * [Dane's Journal](https://github.com/dkbramble/studique/wiki/Dane's-Journal)
