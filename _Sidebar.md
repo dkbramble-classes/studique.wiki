@@ -1,5 +1,3 @@
-Home
-
 Final Deliverables
 
 Deliverables
