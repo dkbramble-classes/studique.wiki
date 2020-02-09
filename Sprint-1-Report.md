@@ -20,7 +20,7 @@ Prepared By: Luke Bassett, Dane Bramble, Jesse David, Kelly Hancox
 ### Dane:
 ### Jesse:
 ### Kelly:
-## Update of Burn Down Chart
+## Update of Burndown Chart
 ## Teamwork Reflections
 ### Luke:
 ### Dane:
