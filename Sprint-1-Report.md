@@ -1,5 +1,5 @@
-# Sprint 1 Report
 Prepared By: Luke Bassett, Dane Bramble, Jesse David, Kelly Hancox
+
 ## Intended Progress
 
 Team Studique’s first sprint started off this first sprint by creating the groundwork for the back end and working on the front and sign up pages. 
