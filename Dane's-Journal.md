@@ -58,4 +58,7 @@ Met with the team to plan out our future sprints, and began implementing Algolia
 ### 02/6/2020 (3 Hours):
 Continued working on getting Algolia to sync with Firebase and to get the data to display.
 
-## Total: 43 Hours
+### 02/9/2020 (2 Hours):
+Zenhub updates and Sprint 1 report writing
+
+## Total: 45 Hours
