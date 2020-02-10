@@ -41,4 +41,7 @@ Played with the firebase database SDK features and started testing CI deployment
 **02/08/2020 (2 Hours)**
 Finished GitHub workflow CI and continued to debug error with deployment to Firebase.
 
-### Total Time: 39.5 hours
+**02/09/2020 (1.5 Hours)**
+Worked on Sprint 1 Report and helped with first master PR.
+
+### Total Time: 41 hours
