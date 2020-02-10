@@ -67,7 +67,7 @@ Trying to determine good styling for sign up.
 
 ### 02/10/2020 (4.0 Hour):
 
-Finishing ticket for sprint 1, writing sprint 1 report, prepping spring 2.
+Finishing ticket for sprint 1, writing sprint 1 report, prepping sprint 2.
 
 
 ## Total: 43.0 Hours
