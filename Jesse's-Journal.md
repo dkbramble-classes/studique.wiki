@@ -57,5 +57,17 @@ Modal's appear useful but are hard to implement on their own.
 
 Met with capstone team to discuss current and future sprints and finished my first ticket.
 
+### 02/07/2020 (1.5 Hour):
 
-## Total: 36.5 Hours
+Working on the login and sign up styling
+
+### 02/09/2020 (1.0 Hour):
+
+Trying to determine good styling for sign up.
+
+### 02/10/2020 (4.0 Hour):
+
+Finishing ticket for sprint 1, writing sprint 1 report, prepping spring 2.
+
+
+## Total: 43.0 Hours
