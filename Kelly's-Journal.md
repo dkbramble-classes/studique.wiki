@@ -37,3 +37,6 @@ Edited index file to include correct css file and worked on creating a gitignore
 
 ### 2/5/2020 (2 hours): 
 Met with group to cover the next sprints and write the sprint report
+
+### 2/9/2020 (1 hour): 
+Worked on report
