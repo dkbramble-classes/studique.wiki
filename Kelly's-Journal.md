@@ -40,3 +40,6 @@ Met with group to cover the next sprints and write the sprint report
 
 ### 2/9/2020 (1 hour): 
 Worked on report
+
+### 2/10/2020 (6 hours): 
+I met with the group, worked on the project for about an hour and a half with them. After that, I spent the evening working on routing and made a pull request. I also got to pull out the navigation bar into its own component.
