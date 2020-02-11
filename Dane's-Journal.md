@@ -61,4 +61,7 @@ Continued working on getting Algolia to sync with Firebase and to get the data t
 ### 02/9/2020 (2 Hours):
 Zenhub updates and Sprint 1 report writing
 
-## Total: 45 Hours
+### 02/10/2020 (2 Hours):
+Met with Professor Engelsma and worked on experimenting more with the look of the front page
+
+## Total: 47 Hours
