@@ -67,4 +67,4 @@ Met with Professor Engelsma and worked on experimenting more with the look of th
 ### 02/13/2020 (2 Hours):
 Added new features for the front page and worked on resizing
 
-## Total: 47 Hours
+## Total: 49 Hours
