@@ -64,5 +64,7 @@ Zenhub updates and Sprint 1 report writing
 ### 02/10/2020 (2 Hours):
 Met with Professor Engelsma and worked on experimenting more with the look of the front page
 
+### 02/13/2020 (2 Hours):
+Added new features for the front page and worked on resizing
 
 ## Total: 47 Hours
