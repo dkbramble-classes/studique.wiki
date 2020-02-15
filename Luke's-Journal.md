@@ -47,7 +47,7 @@ Worked on Sprint 1 Report and helped with first master PR.
 **02/10/2020 (2 Hours)**
 Met with team and professor to discuss project and worked on Sign Up Hook.
 
-**02/11/2020 (2 Hours)**
+**02/12/2020 (3 Hours)**
 Met with team, refactored file structure, and completed Sign In Hook.
 
-### Total Time: 45 hours
+### Total Time: 46 hours
