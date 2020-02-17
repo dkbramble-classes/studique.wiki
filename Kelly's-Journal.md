@@ -43,3 +43,12 @@ Worked on report
 
 ### 2/10/2020 (6 hours): 
 I met with the group, worked on the project for about an hour and a half with them. After that, I spent the evening working on routing and made a pull request. I also got to pull out the navigation bar into its own component.
+
+### 2/12/2020 (3 hours): 
+Worked with group on how we wanted the question cards to look.
+
+### 2/14/2020 (1 hour): 
+Worked on the question card.
+
+### 2/17/2020 (3 hour): 
+Worked on the question cards
