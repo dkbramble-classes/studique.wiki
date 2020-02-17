@@ -67,4 +67,7 @@ Met with Professor Engelsma and worked on experimenting more with the look of th
 ### 02/13/2020 (2 Hours):
 Added new features for the front page and worked on resizing
 
-## Total: 49 Hours
+### 02/16/2020 (4 Hours):
+Fixed a strange npm build issue, figured out URL variable passing and rearranged algolia logic.
+
+## Total: 53 Hours
