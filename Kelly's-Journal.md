@@ -52,3 +52,6 @@ Worked on the question card.
 
 ### 2/17/2020 (5 hours): 
 Worked on the question cards. I finished the UI for them. I'll need to continue working on making them clickable then we'll have to work on adding them to the database.
+
+### 2/19/2020 (3 hours): 
+Made question cards clickable with conditional rendering. 
