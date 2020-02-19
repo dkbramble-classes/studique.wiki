@@ -70,4 +70,10 @@ Added new features for the front page and worked on resizing
 ### 02/16/2020 (4 Hours):
 Fixed a strange npm build issue, figured out URL variable passing and rearranged algolia logic.
 
-## Total: 53 Hours
+### 02/17/2020 (3 Hours):
+Added algolia logo to search bar and resolved an issue with the background image persisting across pages.
+
+### 02/19/2020 (1 Hours):
+Met with the team to go over current sprint progress and work out plans for the presentation.
+
+## Total: 57 Hours
