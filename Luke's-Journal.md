@@ -50,4 +50,7 @@ Met with team and professor to discuss project and worked on Sign Up Hook.
 **02/12/2020 (2.5 Hours)**
 Met with team, refactored file structure, and completed Sign In Hook.
 
-### Total Time: 46 hours
+**02/19/2020 (5 Hours)**
+Met with team, completed user permissions task, and started on retrieving profile data.
+
+### Total Time: 51 hours
