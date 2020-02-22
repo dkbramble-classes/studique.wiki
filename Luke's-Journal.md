@@ -53,4 +53,7 @@ Met with team, refactored file structure, and completed Sign In Hook.
 **02/19/2020 (5.5 Hours)**
 Met with team, completed user permissions task, and started on retrieving profile data.
 
-### Total Time: 51.5 hours
+**02/21/2020 (1.5 Hours)**
+Finished retrieving profile data from Firebase. Started research on Algolia DB update from Firebase's
+
+### Total Time: 53 hours
