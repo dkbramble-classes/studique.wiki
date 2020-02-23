@@ -69,5 +69,41 @@ Trying to determine good styling for sign up.
 
 Finishing ticket for sprint 1, writing sprint 1 report, prepping sprint 2.
 
+### 02/12/2020 (3.5 Hour):
 
-## Total: 43.0 Hours
+Working on styling for sign in and sign up pages. Also met with team
+
+### 02/14/2020 (2.0 Hour):
+
+Finishing some styling changes for sign up and sign in.
+
+### 02/16/2020 (3.5 Hour):
+
+Finishing sign up and sign in looking at starting profile page
+
+### 02/18/2020 (2.0 Hour):
+
+Reviewing changes and researching profile page designs
+
+### 02/19/2020 (2.0 Hour):
+
+Fixing some git issues on my end and researching profile pages.
+
+### 02/20/2020 (3.0 Hour):
+
+Beginning profile page and making initial profile image.
+
+### 02/21/2020 (2.0 Hour):
+
+Finishing some styling changes for sign up and sign in.
+ 
+### 02/22/2020 (3.0 Hour):
+
+Looking at using Lukes hooks for the profile page and brought in Kelly's question cards.
+
+### 02/23/2020 (1.5 Hour):
+
+Updating journal and working on Sprint 2 Presentation
+
+
+## Total: 65.5 Hours
