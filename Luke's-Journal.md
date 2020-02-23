@@ -56,4 +56,7 @@ Met with team, completed user permissions task, and started on retrieving profil
 **02/21/2020 (1.5 Hours)**
 Finished retrieving profile data from Firebase. Started research on Algolia DB update from Firebase's
 
-### Total Time: 53 hours
+**02/22/2020 (2 Hours)**
+Continued looking into Algolia and Firebase connectivity. Finished personal portion of slides.
+
+### Total Time: 55 hours
