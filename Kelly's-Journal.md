@@ -55,3 +55,8 @@ Worked on the question cards. I finished the UI for them. I'll need to continue 
 
 ### 2/19/2020 (3 hours): 
 Made question cards clickable with conditional rendering. 
+
+### 2/22/2020 (1 hour): 
+Made wireframe for question card submission. 
+
+Running total: 55 hours
