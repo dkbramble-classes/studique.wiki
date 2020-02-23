@@ -59,4 +59,7 @@ Made question cards clickable with conditional rendering.
 ### 2/22/2020 (1 hour): 
 Made wireframe for question card submission. 
 
-Running total: 55 hours
+### 2/23/2020 (1 hour): 
+Worked on presentation. 
+
+Running total: 56 hours
