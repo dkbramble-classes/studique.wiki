@@ -76,4 +76,10 @@ Added algolia logo to search bar and resolved an issue with the background image
 ### 02/19/2020 (1 Hours):
 Met with the team to go over current sprint progress and work out plans for the presentation.
 
-## Total: 57 Hours
+### 02/22/2020 (2 Hours):
+Worked on the presentation and added new tickets for the next sprint
+
+### 02/23/2020 (1 Hours):
+Practiced the presentation
+
+## Total: 60 Hours
