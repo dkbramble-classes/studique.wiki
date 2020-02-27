@@ -62,4 +62,10 @@ Made wireframe for question card submission.
 ### 2/23/2020 (1 hour): 
 Worked on presentation. 
 
-Running total: 56 hours
+### 2/23/2020 (1 hour): 
+Collaborated with group members on presentation before class. 
+
+### 2/26/2020 (1 hour): 
+Worked on question form. 
+
+Running total: 58 hours
