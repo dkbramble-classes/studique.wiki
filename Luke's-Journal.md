@@ -59,4 +59,10 @@ Finished retrieving profile data from Firebase. Started research on Algolia DB u
 **02/22/2020 (2 Hours)**
 Continued looking into Algolia and Firebase connectivity. Finished personal portion of slides.
 
+**02/24/2020 (1.5 Hours)**
+Met with team to go over presentation and did minor research into Firebase-Algolia synchronization scripts.
+
+**02/27/2020 (4 Hours)**
+Signed up for Firebase billing to enable external connections to Algolia from the Firebase function. Finished and deployed Firebase synchronization function with Algolia. 
+
 ### Total Time: 55 hours
