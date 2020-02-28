@@ -65,4 +65,7 @@ Met with team to go over presentation and did minor research into Firebase-Algol
 **02/27/2020 (4 Hours)**
 Signed up for Firebase billing to enable external connections to Algolia from the Firebase function. Finished and deployed Firebase synchronization function with Algolia. 
 
-### Total Time: 60.5 hours
+**02/28/2020 (1.5 Hours)**
+Fixed Sign up issue and refactored code to implement Promises.
+
+### Total Time: 62 hours
