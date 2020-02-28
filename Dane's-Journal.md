@@ -77,9 +77,21 @@ Added algolia logo to search bar and resolved an issue with the background image
 Met with the team to go over current sprint progress and work out plans for the presentation.
 
 ### 02/22/2020 (2 Hours):
-Worked on the presentation and added new tickets for the next sprint
+Worked on the presentation and added new tickets for the next sprint.
 
 ### 02/23/2020 (1 Hours):
-Practiced the presentation
+Practiced the presentation.
 
-## Total: 60 Hours
+### 02/24/2020 (2 Hours):
+Practiced the presentation more, and met with Professor Engelsma to give an update on our project.
+
+### 02/25/2020 (2 Hours):
+Did research into React hooks as well as using useState vs Reducers.
+
+### 02/26/2020 (2 Hours):
+Began implementing state code and refactoring existing code to manage state.
+
+### 02/28/2020 (3 Hours):
+Finished implementing state code and began looking into keeping local storage for maintaining state on page refreshing.
+
+## Total: 69 Hours
