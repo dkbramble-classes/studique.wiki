@@ -105,5 +105,8 @@ Looking at using Lukes hooks for the profile page and brought in Kelly's questio
 
 Updating journal and working on Sprint 2 Presentation
 
+### 02/24/2020 (2.5 Hour):
 
-## Total: 65.5 Hours
+Prepped for sprint 2 presentation, met with Professor Engelsma and Presented sprint 2.
+
+## Total: 67.5 Hours
