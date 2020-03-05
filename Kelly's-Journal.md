@@ -68,4 +68,7 @@ Collaborated with group members on presentation before class.
 ### 2/26/2020 (1 hour): 
 Worked on question form. 
 
-Running total: 58 hours
+### 3/4/2020 (5 hours): 
+Finished first version of question form. 
+
+Running total: 63 hours
