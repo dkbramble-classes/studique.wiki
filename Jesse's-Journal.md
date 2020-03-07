@@ -109,4 +109,28 @@ Updating journal and working on Sprint 2 Presentation
 
 Prepped for sprint 2 presentation, met with Professor Engelsma and Presented sprint 2.
 
-## Total: 67.5 Hours
+### 03/01/2020 (2.5 Hour):
+
+Worked on some styling changes for sign in and sign up.
+
+### 03/02/2020 (2.0 Hour):
+
+Reviewed some code changes and prepped for adding more functionality to profile page
+
+### 03/03/2020 (3.5 Hour):
+
+Spent a lot of time trying to figure out hooks and how to use them.
+
+### 03/05/2020 (3.0 Hour):
+
+Was able to get displayName in profile page to populate.
+
+### 03/06/2020 (5.0 Hour):
+
+Profile page can now add and display a user's profile image.  Also navbar can navigate you to profile page when logged in and will let you sign out.
+
+### 03/07/2020 (1 Hour):
+
+Approved pull requests and worked on journal entries.
+
+## Total: 84.5 Hours
