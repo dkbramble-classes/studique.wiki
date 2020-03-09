@@ -44,29 +44,29 @@ There were no changes to the backlog from this sprint on Kelly’s end. The task
 
 
 ## Update of Burndown Chart 
-*OLD*
 
 <kbd>
 <img src="https://github.com/dkbramble/studique/blob/wiki-assets/Sprint%203/burndown.png" border="1">
 </kbd>
 
+Spring break made finishing tickets in a timely manner more difficult than expected. Despite this, the team was still able to finish the tickets on time. The team expects burndown charts in the future to look more like our burndown charts from previous sprints.
 
-While Team Studique wasn’t as close to the ideal as they’d like, other outside events prevented the team from finishing tickets as fast as they’d prefer. They also were not on top of closing tickets out as soon as the issues were completed, so this may not be reflected accurately in the burndown chart. Despite these issues, they were still able to finish all of the tickets on time. In the future, they will try to complete issues in a more timely manner and will close the tickets out as soon as they are complete. Team Studique will also try to split the tickets into smaller sizes so that they aren’t all being completed at the last second.
+Issues Created for Sprint 4
+* Question card and user profile backend integration.
+* Voting Firebase Backend
+* Firebase Rules
+* Voting Algolia Backend
+* Promise Handling Clean-Up
+* Base Creation of the Results Page
+* Navbar sign out potential memory leak
+* Sorting
+* Navbar searchbar
+* Integrate database with question card form
+* Update method for user information and question cards
+* Improve Profile UI
+* Results + UI Initial Tests
+* Image Resizing Extensions
 
-Issues Modified For Sprint 2
-* Page Routing
-* Complete Home Page
-* Base Creation of Question Card
-* Initialize hooks for search-based  queries
-
-These tickets were given more detail and estimation points for the sprint.
-
-Issues Created For Sprint 2
-
-Issues were smaller in size this time in order to be more manageable, but involve work on:
-* Navbar Components
-* Firebase User Data
-* Base Creation of Profile Page
 
 ## Teamwork Reflections
 
@@ -80,5 +80,4 @@ Kelly thinks that front-loading the work has set the team in a good position for
 
 ## Conclusion
 
-*OLD*
-Overall, the team finished the following items: a UI draft of the sign-up page, the front page, and the login page. They initialized the database and created continuous integration with the firebase server. They also established some uniform styles and created base files for future pages. During the second week of the sprint, they also planned out a rough idea of their future three sprints to get to a minimum viable product, so they are just getting started, but seem to be on track for now.  They are confident in their ability to develop this website and do not currently foresee any major issues in the future that would prevent them from reaching their goal.
+Overall, the team finished the following items: State management, question card form, Firebase / Algolia syncing, and the profile page. While we have yet to resolve some bugs found during the linking of state handling the profile page, the team fully expects to resolve in time for the next sprint. The team’s goal is to have a mostly complete version of the website by the end of next sprint, and believes that this can be accomplished given their current workload. The team hopes to use the completed build to gain valuable feedback from the capstone class and other students. other students and the rest of the capstone class.
