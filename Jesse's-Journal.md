@@ -137,4 +137,4 @@ Approved pull requests and worked on journal entries.
 
 Worked on fixing bugs and integrating final items for this sprint.  Also worked on the report for sprint 3.
 
-## Total: 90.5 Hours
+## Total: 91 Hours
