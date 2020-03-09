@@ -94,4 +94,13 @@ Began implementing state code and refactoring existing code to manage state.
 ### 02/28/2020 (3 Hours):
 Finished implementing state code and began looking into keeping local storage for maintaining state on page refreshing.
 
-## Total: 69 Hours
+### 02/29/2020 (1 Hours):
+Finished local storage implementation.
+
+### 03/04/2020 (2 Hours):
+I reviewed new PRs and began working on the Sprint 3 Report
+
+### 03/08/2020 (4 Hours):
+I added a input to change the display name on the profile page, reviewed PRs, and worked on the Sprint 3 Report.
+
+## Total: 76 Hours
