@@ -47,7 +47,7 @@ There were no changes to the backlog from this sprint on Kelly’s end. The task
 *OLD*
 
 <kbd>
-<img src="https://github.com/dkbramble/studique/blob/wiki-assets/Sprint%201/burndown.png" border="1">
+<img src="https://github.com/dkbramble/studique/blob/wiki-assets/Sprint%203/burndown.png" border="1">
 </kbd>
 
 
