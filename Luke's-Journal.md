@@ -68,7 +68,7 @@ Signed up for Firebase billing to enable external connections to Algolia from th
 **02/28/2020 (1.5 Hours)**
 Fixed Sign up issue and refactored code to implement Promises.
 
-**03/08/2020 (2 Hours)**
+**03/08/2020 (3 Hours)**
 Helped update display name on profile page and completed portion of report.
 
-### Total Time: 64 hours
+### Total Time: 65 hours
