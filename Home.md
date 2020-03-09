@@ -10,6 +10,7 @@
 * [Feasibility Study Presentation](https://github.com/dkbramble/studique/wiki/Feasibility-Study-Presentation)
 * [Sprint 1 Report](https://github.com/dkbramble/studique/wiki/Sprint-1-Report)
 * [Sprint 2 Presentation](https://github.com/dkbramble/studique/wiki/Sprint-2-Presentation)
+* [Sprint 3 Report](https://github.com/dkbramble/studique/wiki/Sprint-3-Report)
 
 ## Journals
 * [Dane's Journal](https://github.com/dkbramble/studique/wiki/Dane's-Journal)
