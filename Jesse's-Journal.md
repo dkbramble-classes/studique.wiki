@@ -133,4 +133,8 @@ Profile page can now add and display a user's profile image.  Also navbar can na
 
 Approved pull requests and worked on journal entries.
 
-## Total: 84.5 Hours
+### 03/08/2020 (6 Hour):
+
+Worked on fixing bugs and integrating final items for this sprint.  Also worked on the report for sprint 3.
+
+## Total: 90.5 Hours
