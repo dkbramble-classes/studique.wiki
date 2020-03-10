@@ -71,4 +71,8 @@ Worked on question form.
 ### 3/4/2020 (5 hours): 
 Finished first version of question form. 
 
-Running total: 63 hours
+### 3/6/2020 (1 hour): 
+Added to the sprint report.
+
+
+Running total: 64 hours
