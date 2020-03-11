@@ -101,6 +101,12 @@ Finished local storage implementation.
 I reviewed new PRs and began working on the Sprint 3 Report
 
 ### 03/08/2020 (4 Hours):
-I added a input to change the display name on the profile page, reviewed PRs, and worked on the Sprint 3 Report.
+I added an input to change the display name on the profile page, reviewed PRs, and worked on the Sprint 3 Report.
 
-## Total: 76 Hours
+### 03/09/2020 (1 Hours):
+I looked into creating or finding an icon for the search button.
+
+### 03/08/2020 (4 Hours):
+I created the navbar search bar and found a way to exclude elements based on url.
+
+## Total: 81 Hours
