@@ -106,7 +106,7 @@ I added an input to change the display name on the profile page, reviewed PRs, a
 ### 03/09/2020 (1 Hours):
 I looked into creating or finding an icon for the search button.
 
-### 03/08/2020 (4 Hours):
+### 03/10/2020 (4 Hours):
 I created the navbar search bar and found a way to exclude elements based on url.
 
 ## Total: 81 Hours
