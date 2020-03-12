@@ -109,4 +109,7 @@ I looked into creating or finding an icon for the search button.
 ### 03/10/2020 (4 Hours):
 I created the navbar search bar and found a way to exclude elements based on url.
 
-## Total: 81 Hours
+### 03/10/2020 (2 Hours):
+The group met to plan the upcoming sprints and I fixed a bug with the nav searchbar.
+
+## Total: 83 Hours
