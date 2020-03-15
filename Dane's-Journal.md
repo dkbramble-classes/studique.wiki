@@ -112,4 +112,11 @@ I created the navbar search bar and found a way to exclude elements based on url
 ### 03/10/2020 (2 Hours):
 The group met to plan the upcoming sprints and I fixed a bug with the nav searchbar.
 
-## Total: 83 Hours
+### 03/12/2020 (2 Hours):
+I worked on researching Algolia sorting and created a basic dropdown for it.
+
+
+### 03/14/2020 (4 Hours):
+I created up and down vote buttons and added in all functionality except for firebases. I also worked on doing more research into Algolia data.
+
+## Total: 89 Hours
