@@ -74,5 +74,11 @@ Finished first version of question form.
 ### 3/6/2020 (1 hour): 
 Added to the sprint report.
 
+### 3/6/2020 (3 hours): 
+Trying to understand passing the string to the cards. 
+
+### 3/15/2020 (4 hour): 
+Spent some time reading about hooks and passing the query. Added to the database, waiting on Luke to add to the database to finish the question cards.
+
 
 Running total: 64 hours
