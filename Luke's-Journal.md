@@ -71,4 +71,10 @@ Fixed Sign up issue and refactored code to implement Promises.
 **03/08/2020 (3 Hours)**
 Helped update display name on profile page and completed portion of report.
 
-### Total Time: 65 hours
+**03/11/2020 (3 Hours)**
+Met with team and started development on Question card integration into database.
+
+**03/13/2020 (1.5 Hours)**
+Continued Q-Card integration
+
+### Total Time: 69.5 hours
