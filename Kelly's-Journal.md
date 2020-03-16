@@ -74,7 +74,7 @@ Finished first version of question form.
 ### 3/6/2020 (1 hour): 
 Added to the sprint report.
 
-### 3/6/2020 (3 hours): 
+### 3/11/2020 (3 hours): 
 Trying to understand passing the string to the cards. 
 
 ### 3/15/2020 (4 hour): 
