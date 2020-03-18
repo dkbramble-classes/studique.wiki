@@ -141,4 +141,8 @@ Worked on fixing bugs and integrating final items for this sprint.  Also worked 
 
 Working on image resizing.
 
-## Total: 94 Hours
+## 03/18/20 (3 Hour):
+
+Image resizing and memory leak bug.
+
+## Total: 97 Hours
