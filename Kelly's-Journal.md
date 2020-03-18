@@ -80,8 +80,13 @@ Worked with group on planning out some sprints and how we would send data throug
 ### 3/12/2020 (3 hours): 
 Trying to understand passing the string to the cards. 
 
-### 3/15/2020 (4 hour): 
+### 3/15/2020 (4 hours): 
 Spent some time reading about hooks and passing the query. Added to the database, waiting on Luke to add to the database to finish the question cards.
 
+### 3/16/2020 (4 hours): 
+Collaborated with Luke and Dane on getting the database synching with Algolia, then implemented title and body of question
 
-Running total: 73 hours
+### 3/18/2020 (2 hours): 
+Met with group for a bit to discuss progress and added button to comments for Luke. Will need to finish getting user information from the userID.
+
+Running total: 79 hours
