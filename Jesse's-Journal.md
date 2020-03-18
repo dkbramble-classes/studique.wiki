@@ -137,4 +137,8 @@ Approved pull requests and worked on journal entries.
 
 Worked on fixing bugs and integrating final items for this sprint.  Also worked on the report for sprint 3.
 
-## Total: 91 Hours
+## 03/17/2020 (3 Hour):
+
+Working on image resizing.
+
+## Total: 94 Hours
