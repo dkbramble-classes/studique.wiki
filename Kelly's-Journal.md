@@ -86,7 +86,7 @@ Spent some time reading about hooks and passing the query. Added to the database
 ### 3/16/2020 (4 hours): 
 Collaborated with Luke and Dane on getting the database synching with Algolia, then implemented title and body of question
 
-### 3/18/2020 (2 hours): 
-Met with group for a bit to discuss progress and added button to comments for Luke. Will need to finish getting user information from the userID.
+### 3/18/2020 (4 hours): 
+Met with group for a bit to discuss progress and added button to comments for Luke. Spent a long time trying to add conditional rendering for tags, but didn't work. Will also need to finish getting user information from the userID.
 
-Running total: 79 hours
+Running total: 81 hours
