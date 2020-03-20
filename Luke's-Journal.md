@@ -77,4 +77,13 @@ Met with team and started development on Question card integration into database
 **03/13/2020 (1.5 Hours)**
 Continued Q-Card integration
 
-### Total Time: 69.5 hours
+**03/15/2020 (1.5 Hours)**
+Finishing up Q-card creation in DB.
+
+**03/16/2020 (2 Hours)**
+Finished Q-Card creation in DB.
+
+**03/18/2020 (2 Hours)**
+Started handling comments in DB.
+
+### Total Time: 75 hours
