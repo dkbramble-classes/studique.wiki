@@ -86,4 +86,7 @@ Finished Q-Card creation in DB.
 **03/18/2020 (2 Hours)**
 Started handling comments in DB.
 
-### Total Time: 75 hours
+**03/20/2020 (4.5 Hours)**
+Finished comments and rating backend/UI integration.
+
+### Total Time: 79.5 hours
