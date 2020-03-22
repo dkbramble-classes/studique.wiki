@@ -89,4 +89,7 @@ Started handling comments in DB.
 **03/20/2020 (5 Hours)**
 Finished comments and rating backend/UI integration.
 
-### Total Time: 80 hours
+**03/21/2020 (3.5 Hours)**
+Helped fix various bugs/issues with question backend.
+
+### Total Time: 83.5 hours
