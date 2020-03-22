@@ -145,7 +145,7 @@ Working on image resizing.
 
 Image resizing and memory leak bug.
 
-## 03/20/20 (1 Hour):
+### 03/20/20 (1 Hour):
 
 Beginning UI fixes for profile page and memory leak issues.
 
