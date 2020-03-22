@@ -89,4 +89,10 @@ Collaborated with Luke and Dane on getting the database synching with Algolia, t
 ### 3/18/2020 (4 hours): 
 Met with group for a bit to discuss progress and added button to comments for Luke. Spent a long time trying to add conditional rendering for tags, but didn't work. Will also need to finish getting user information from the userID.
 
-Running total: 81 hours
+### 3/21/2020 (2 hours): 
+Worked on UI for results page overall. Worked on sprint report.
+
+### 3/22/2020 (2 hours): 
+Worked with group to finish results. Worked on sprint report. This was all more difficult than it was in the past because of the communication barriers.
+
+Running total: 85 hours
