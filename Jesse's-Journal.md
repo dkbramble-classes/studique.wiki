@@ -137,11 +137,11 @@ Approved pull requests and worked on journal entries.
 
 Worked on fixing bugs and integrating final items for this sprint.  Also worked on the report for sprint 3.
 
-## 03/17/2020 (3 Hour):
+### 03/17/2020 (3 Hour):
 
 Working on image resizing.
 
-## 03/18/20 (3 Hour):
+### 03/18/20 (3 Hour):
 
 Image resizing and memory leak bug.
 
@@ -149,7 +149,7 @@ Image resizing and memory leak bug.
 
 Beginning UI fixes for profile page and memory leak issues.
 
-## 03/21/20 (4 Hour):
+### 03/21/20 (4 Hour):
 
 Completed tickets, helped with merge requests, and worked on sprint 5 report.
 
