@@ -145,4 +145,12 @@ Working on image resizing.
 
 Image resizing and memory leak bug.
 
-## Total: 97 Hours
+## 03/20/20 (1 Hour):
+
+Beginning UI fixes for profile page and memory leak issues.
+
+## 03/21/20 (4 Hour):
+
+Completed tickets, helped with merge requests, and worked on sprint 5 report.
+
+## Total: 102 Hours
