@@ -124,16 +124,16 @@ I moved back sorting in place of UI tests and began research into testing.
 ### 03/16/2020 (3 Hours):
 I worked through resolving dependency issues and experimented with testing. I also helped resolve some existing problems and bugs with the other team members.
 
-### 03/18/2020 (3 Hours):
+### 03/18/2020 (1 Hours):
 I began making progress on UI testing using React Testing Library. I created basic tests for the search bars and worked on Algolia ranking and data management for voting.
 
-### 03/20/2020 (4 Hours):
+### 03/20/2020 (2 Hours):
 I tried to resolve issues with testing routing in RTL. I also added new tests for the sign in and sign up page.
 
-### 03/21/2020 (4 Hours):
+### 03/21/2020 (3 Hours):
 I finished the tests for the profile page, navbar, and question form.
 
 ### 03/22/2020 (4 Hours):
 I helped some more with resolving some lingering issues with the team. We also met to determine sprint 5 contents and wrote the report and update tickets.
 
-## Total:110 Hours
+## Total:106 Hours
