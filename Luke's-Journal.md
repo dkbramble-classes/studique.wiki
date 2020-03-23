@@ -92,4 +92,7 @@ Finished comments and rating backend/UI integration.
 **03/21/2020 (4.5 Hours)**
 Helped fix various bugs/issues with question backend.
 
-### Total Time: 84.5 hours
+**03/22/2020 (2.5 Hours)**
+Met with team to discuss next sprint and helped Kelly with profile pic issue.
+
+### Total Time: 87 hours
