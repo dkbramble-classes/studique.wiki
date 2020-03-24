@@ -95,4 +95,7 @@ Worked on UI for results page overall. Worked on sprint report.
 ### 3/22/2020 (2 hours): 
 Worked with group to finish results. Worked on sprint report. This was all more difficult than it was in the past because of the communication barriers.
 
-Running total: 85 hours
+### 3/23/2020 (1 hour): 
+Trying to pull in the database cards.
+
+###Running total: 87 hours
