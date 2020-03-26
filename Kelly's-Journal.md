@@ -98,4 +98,7 @@ Worked with group to finish results. Worked on sprint report. This was all more 
 ### 3/23/2020 (1 hour): 
 Trying to pull in the database cards.
 
-###Running total: 87 hours
+### 3/25/2020 (4 hour): 
+Worked with Luke to pull in database information and then debugged for a long time. I wish I could say this resolved, but it didn't, and then our group found more problems.
+
+###Running total: 91 hours
