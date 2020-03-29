@@ -136,4 +136,14 @@ I finished the tests for the profile page, navbar, and question form.
 ### 03/22/2020 (4 Hours):
 I helped some more with resolving some lingering issues with the team. We also met to determine sprint 5 contents and wrote the report and update tickets.
 
-## Total:106 Hours
+### 03/25/2020 (5 Hours):
+Spent time trying to resolve an issue where cards would keep re-rendering.
+
+### 03/26/2020 (4 Hours):
+Set up the replica database for sorting and implemented the sorting
+
+### 03/27/2020 (3 Hours):
+Resolved some issues surrounding the sorting bug and added a few fixes for miscellaneous issues with state.
+
+
+## Total:119 Hours
