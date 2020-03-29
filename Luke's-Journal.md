@@ -95,4 +95,10 @@ Helped fix various bugs/issues with question backend.
 **03/22/2020 (2.5 Hours)**
 Met with team to discuss next sprint and helped Kelly with profile pic issue.
 
-### Total Time: 87 hours
+**03/25/2020 (3 Hours)**
+Worked on issues with profile pictures and a re-rendering issue.
+
+**03/28/2020 (3.5 Hours)**
+Finished profile picture and looked further into the re-rendering repetition issue. 
+
+### Total Time: 93.5 hours
