@@ -101,4 +101,10 @@ Worked on issues with profile pictures and a re-rendering issue.
 **03/28/2020 (3.5 Hours)**
 Finished profile picture and looked further into the re-rendering repetition issue. 
 
-### Total Time: 93.5 hours
+**03/29/2020 (1.5 Hours)**
+Attempted to refactor state initialization to fix re-rendering issue, but async timing prevented the change.
+
+**03/30/2020 (1.5 Hours)**
+Started focusing on placing comments in Q-Cards through the information stored in Firebase. 
+
+### Total Time: 96.5 hours
