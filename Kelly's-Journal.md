@@ -105,6 +105,9 @@ Worked with Luke to pull in database information and then debugged for a long ti
 Switched the way we were pulling in the algolia search. It finally worked to get the profile questions. 
 
 ### 3/31/2020 (4 hours): 
-Started working on getting the comments to load in off of Luke's branch.
+Working on getting the comments to load in off of Luke's branch.
 
-###Running total: 99 hours
+### 4/1/2020 (5 hours): 
+Fixed error with comments re rendering indefinitely. It had to do with updating state within the comment profile image render. Met with group to discuss final steps and deliverable. Finally, looked through the project for some missing problems. Fixed some existing UI bugs. 
+
+###Running total: 104 hours
