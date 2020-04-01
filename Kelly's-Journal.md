@@ -98,7 +98,13 @@ Worked with group to finish results. Worked on sprint report. This was all more 
 ### 3/23/2020 (1 hour): 
 Trying to pull in the database cards.
 
-### 3/25/2020 (4 hour): 
+### 3/25/2020 (4 hours): 
 Worked with Luke to pull in database information and then debugged for a long time. I wish I could say this resolved, but it didn't, and then our group found more problems.
 
-###Running total: 91 hours
+### 3/30/2020 (4 hours): 
+Switched the way we were pulling in the algolia search. It finally worked to get the profile questions. 
+
+### 3/31/2020 (4 hours): 
+Started working on getting the comments to load in off of Luke's branch.
+
+###Running total: 99 hours
