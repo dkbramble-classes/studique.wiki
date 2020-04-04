@@ -110,4 +110,10 @@ Working on getting the comments to load in off of Luke's branch.
 ### 4/1/2020 (5 hours): 
 Fixed error with comments re rendering indefinitely. It had to do with updating state within the comment profile image render. Met with group to discuss final steps and deliverable. Finally, looked through the project for some missing problems. Fixed some existing UI bugs. 
 
-###Running total: 104 hours
+### 4/4/2020 (2 hours): 
+Worked on re rendering bug. Spoke with group about final steps.
+
+### 4/5/2020 (1 hour): 
+Worked on sprint 5 report.
+
+###Running total: 107 hours
