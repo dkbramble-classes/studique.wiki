@@ -153,4 +153,12 @@ Beginning UI fixes for profile page and memory leak issues.
 
 Completed tickets, helped with merge requests, and worked on sprint 5 report.
 
-## Total: 102 Hours
+### 03/23/20 (2 Hour):
+
+Started new branch and started working on default profile picture placement.
+
+### 03/28/20 (1 Hour):
+
+Merged some pull requests and decided to use a solution that Luke and Kelly made for default profile image.
+
+## Total: 105 Hours
