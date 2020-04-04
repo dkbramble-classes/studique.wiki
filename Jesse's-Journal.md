@@ -161,4 +161,16 @@ Started new branch and started working on default profile picture placement.
 
 Merged some pull requests and decided to use a solution that Luke and Kelly made for default profile image.
 
-## Total: 105 Hours
+### 03/30/20 (2 Hour):
+
+Working on errorClass and merging pull requests
+
+### 04/01/20 (4.5 Hour):
+
+Kelly showed me alerts and how to use them.  Implementing them across the app for error handling.
+
+### 04/04/20 (3 Hour):
+
+Working on wiki, sprint report, and poster revisions.
+
+## Total: 114.5 Hours
