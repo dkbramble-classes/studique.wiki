@@ -107,4 +107,16 @@ Attempted to refactor state initialization to fix re-rendering issue, but async 
 **03/30/2020 (1.5 Hours)**
 Started focusing on placing comments in Q-Cards through the information stored in Firebase. 
 
-### Total Time: 96.5 hours
+**04/01/2020 (2 Hours)**
+Helped place comments in UI and re-adjust backend storage.
+
+**04/03/2020 (3 Hours)**
+Worked on fixing re-rendering with Effect hooks but had issues with async timing.
+
+**04/04/2020 (3 Hours)**
+Cleaned up Database, met with team to plan for remaining work, and continued trying to fix re-render issue.
+
+**04/05/2020 (1.5 Hours)**
+Worked on Sprint 5 presentation, and worked on adding a delete question function.
+
+### Total Time: 107 hours
