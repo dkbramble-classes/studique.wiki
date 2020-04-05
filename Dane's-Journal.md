@@ -137,7 +137,7 @@ I finished the tests for the profile page, navbar, and question form.
 I helped some more with resolving some lingering issues with the team. We also met to determine sprint 5 contents and wrote the report and update tickets.
 
 ### 03/25/2020 (5 Hours):
-Spent time trying to resolve an issue where cards would keep re-rendering.
+I spent time trying to resolve an issue where cards would keep re-rendering.
 
 ### 03/26/2020 (4 Hours):
 Set up the replica database for sorting and implemented the sorting
@@ -145,5 +145,19 @@ Set up the replica database for sorting and implemented the sorting
 ### 03/27/2020 (3 Hours):
 Resolved some issues surrounding the sorting bug and added a few fixes for miscellaneous issues with state.
 
+### 03/30/2020 (2 Hours):
+I began work on the poster by writing the information that would be on it.
 
-## Total:119 Hours
+### 03/31/2020 (3 Hours):
+I fixed some issues regarding sorting and Link components not working as expected. I also worked with Kelly on pulling in questions into the profile page.
+
+### 04/1/2020 (5 Hours):
+I met with the team and we talked over some of the existing plans for the rest of the semester. I also worked on the rest of the poster.
+
+### 04/3/2020 (3 Hours):
+I refined the poster and organized our deliverables for the end of the sprint
+
+### 04/5/2020 (2 Hours):
+I finished up the presentation slides and practiced the presentation.
+
+## Total:134 Hours
