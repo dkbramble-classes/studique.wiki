@@ -1,4 +1,4 @@
-### Prospectus Proposal
+### Capstone Timesheet
 **1/6/2020 (1 hour)**
 Created journal, planned initial meeting with team, updated slack and GitHub profiles, and read capstone project introduction document
 
