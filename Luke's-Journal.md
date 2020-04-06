@@ -116,7 +116,7 @@ Worked on fixing re-rendering with Effect hooks but had issues with async timing
 **04/04/2020 (3 Hours)**
 Cleaned up Database, met with team to plan for remaining work, and continued trying to fix re-render issue.
 
-**04/05/2020 (1.5 Hours)**
+**04/05/2020 (2 Hours)**
 Worked on Sprint 5 presentation, and worked on adding a delete question function.
 
-### Total Time: 107 hours
+### Total Time: 107.5 hours
