@@ -173,4 +173,8 @@ Kelly showed me alerts and how to use them.  Implementing them across the app fo
 
 Working on wiki, sprint report, and poster revisions.
 
-## Total: 114.5 Hours
+### 04/05/20 (2 Hour):
+
+Reviewed demo and finished up Sprint 5 report slides.
+
+## Total: 116.5 Hours
