@@ -119,4 +119,7 @@ Cleaned up Database, met with team to plan for remaining work, and continued try
 **04/05/2020 (2 Hours)**
 Worked on Sprint 5 presentation, and worked on adding a delete question function.
 
-### Total Time: 107.5 hours
+**04/06/2020 (1 Hour)**
+Met with team to go over presentation and presented to course instructor.
+
+### Total Time: 108.5 hours
