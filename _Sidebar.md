@@ -1,5 +1,6 @@
 Final Deliverables
 * [Final Poster](https://github.com/dkbramble/studique/wiki/Final-Poster)
+* [Final Presentation](https://github.com/dkbramble/studique/wiki/Final-Presentation)
 
 Deliverables
 * [Prospectus](https://github.com/dkbramble/studique/wiki/Prospectus)
