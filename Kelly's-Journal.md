@@ -116,4 +116,7 @@ Worked on re rendering bug. Spoke with group about final steps.
 ### 4/5/2020 (1 hour): 
 Worked on sprint 5 report.
 
-###Running total: 107 hours
+### 4/11/2020 (2 hours): 
+Worked on lightning talk video report.
+
+###Running total: 109 hours
