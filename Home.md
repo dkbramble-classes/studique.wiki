@@ -5,7 +5,7 @@
 ## Final Deliverables
 * [Final Poster](https://github.com/dkbramble/studique/wiki/Final-Poster)
 * [Final Presentation](https://github.com/dkbramble/studique/wiki/Final-Presentation)
-* [Lightning talk](https://www.youtube.com/watch?v=ON_wsT1jfcY&t=34s)
+* [Lightning talk](https://www.youtube.com/watch?v=ON_wsT1jfcY)
 
 ## Deliverables
 * [Prospectus](https://github.com/dkbramble/studique/wiki/Prospectus)
