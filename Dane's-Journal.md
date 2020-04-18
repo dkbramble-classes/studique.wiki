@@ -160,4 +160,19 @@ I refined the poster and organized our deliverables for the end of the sprint
 ### 04/5/2020 (2 Hours):
 I finished up the presentation slides and practiced the presentation.
 
-## Total:134 Hours
+### 04/6/2020 (2 Hours):
+The team ran through a practice presentation, made some quick adjustments to the project to improve user experience, and gave the sprint presentation to Professor Engelsma.
+
+### 04/8/2020 (1 Hours):
+I reviewed work on the video made for the final deliverables and began organizing the report into segments.
+
+### 04/11/2020 (2 Hours):
+I met with the team to split up more work in regards to the final paper and worked on the slides together.
+
+### 04/13/2020 (3 Hours):
+I finished the ethics portion of the final report, as well as my portion of the reflection.
+
+### 04/15/2020 (2 Hours):
+I finished the conclusion of the final report as well as the search functionality section.
+
+## Total:144 Hours
