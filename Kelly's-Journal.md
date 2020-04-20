@@ -119,4 +119,7 @@ Worked on sprint 5 report.
 ### 4/11/2020 (2 hours): 
 Worked on lightning talk video report.
 
-###Running total: 109 hours
+### 4/16/2020 (2 hours): 
+Worked on the final report.
+
+###Running total: 111 hours
