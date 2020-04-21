@@ -177,4 +177,32 @@ Working on wiki, sprint report, and poster revisions.
 
 Reviewed demo and finished up Sprint 5 report slides.
 
-## Total: 116.5 Hours
+### 04/06/20 (1 Hour):
+
+Met with team to go over presentation and presented to instructor.
+
+### 04/11/20 (1.5 Hour):
+
+Met with team to go over final deliverables and to designate work.
+
+### 04/13/20 (3 Hour):
+
+Began prepping, filming, and editing project demo.
+
+### 04/14/20 (2 Hour):
+
+Edited project demo.
+
+### 04/15/20 (3 Hour):
+
+Edited and finished project demo.
+
+### 04/19/20 (1.5 Hour):
+
+Completed assigned sections of the report.
+
+### 04/20/20 (1.5 Hour):
+
+Met with team to discuss presentation on Wednesday and to review first draft of final report.
+
+## Total: 130 Hours
