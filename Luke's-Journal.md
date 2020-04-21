@@ -122,4 +122,25 @@ Worked on Sprint 5 presentation, and worked on adding a delete question function
 **04/06/2020 (1 Hour)**
 Met with team to go over presentation and presented to course instructor.
 
-### Total Time: 108.5 hours
+**04/08/2020 (0.5 Hours)**
+Reviewed final deliverable dates and checklist.
+
+**04/11/2020 (1.5 Hours)**
+Met with team to work on and divide work for presentation and first round deliverables. 
+
+**04/13/2020 (1 Hour)**
+Reviewed teams video deliverables and wrote project abstract.
+
+**04/17/2020 (2 Hours)**
+Reviewed current work on report and began writing the reports abstract and introduction.
+
+**04/18/2020 (1.5 Hours)**
+Finished abstract and introduction, with new system organization chart. Started work on Firebase database implementation section.
+
+**04/19/2020 (1.5 Hours)**
+Finished all assigned section of report (Firebase sections, teamwork reflection, personal technical growth).
+
+**04/20/2020 (1.5 Hours)**
+Met with team to discuss plan for Wednesday and reviewed first complete draft of the report.
+
+### Total Time: 118 hours
