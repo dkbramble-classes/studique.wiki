@@ -143,4 +143,7 @@ Finished all assigned section of report (Firebase sections, teamwork reflection,
 **04/20/2020 (1.5 Hours)**
 Met with team to discuss plan for Wednesday and reviewed first complete draft of the report.
 
-### Total Time: 118 hours
+**04/21/2020 (3.5 Hours)**
+Worked on deleting comments functionality and addressing issue of page refresh for certain events.
+
+### Total Time: 121.5 hours
