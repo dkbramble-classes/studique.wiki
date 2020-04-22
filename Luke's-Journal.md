@@ -146,4 +146,7 @@ Met with team to discuss plan for Wednesday and reviewed first complete draft of
 **04/21/2020 (3.5 Hours)**
 Worked on deleting comments functionality and addressing issue of page refresh for certain events.
 
-### Total Time: 121.5 hours
+**04/22/2020 (2 Hours)**
+Finished minor edits to PR's, met with group to discuss presentation, and completed the final presentation.
+
+### Total Time: 123.5 hours
