@@ -25,5 +25,3 @@
 * [Luke's Journal](https://github.com/dkbramble/studique/wiki/Luke's-Journal)
 * [Jesse's Journal](https://github.com/dkbramble/studique/wiki/Jesse's-Journal)
 * [Kelly's Journal](https://github.com/dkbramble/studique/wiki/Kelly's-Journal)
-
-## Miscellaneous
