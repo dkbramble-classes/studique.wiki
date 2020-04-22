@@ -169,10 +169,18 @@ I reviewed work on the video made for the final deliverables and began organizin
 ### 04/11/2020 (2 Hours):
 I met with the team to split up more work in regards to the final paper and worked on the slides together.
 
-### 04/13/2020 (3 Hours):
+### 04/13/2020 (2 Hours):
 I finished the ethics portion of the final report, as well as my portion of the reflection.
 
 ### 04/15/2020 (2 Hours):
 I finished the conclusion of the final report as well as the search functionality section.
+
+### 04/17/2020 (5 Hours):
+I tried some different methods for resolving our re-rendering issue but without success.
+
+### 04/21/2020 (4 Hours):
+I looked through some last-minute code changes, gathered all our resources into the wiki, and made some final touches on the final report. I also practiced in preparation for the presentation the next day.
+
+
 
 ## Total:144 Hours
