@@ -181,6 +181,10 @@ I tried some different methods for resolving our re-rendering issue but without 
 ### 04/21/2020 (4 Hours):
 I looked through some last-minute code changes, gathered all our resources into the wiki, and made some final touches on the final report. I also practiced in preparation for the presentation the next day.
 
+### 04/21/2020 (4 Hours):
+I looked through some last-minute code changes, gathered all our resources into the wiki, and made some final touches on the final report. I also practiced in preparation for the presentation the next day.
 
+### 04/22/2020 (1.5 Hours):
+I practiced running through the poster session with the team and then did it officially.
 
-## Total: 152 Hours
+## Total: 153.5 Hours
