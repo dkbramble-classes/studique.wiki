@@ -6,6 +6,7 @@
 * [Final Poster](https://github.com/dkbramble/studique/wiki/Final-Poster)
 * [Final Presentation](https://github.com/dkbramble/studique/wiki/Final-Presentation)
 * [Final Demo Video](https://github.com/dkbramble/studique/wiki/Final-Demo-Video)
+* [Final Report](https://github.com/dkbramble/studique/wiki/Final-Report)
 * [Lightning Talk - Youtube](https://www.youtube.com/watch?v=ON_wsT1jfcY)
 * [Lightning Talk - Downloadable](https://drive.google.com/open?id=1k9253GxaInaPGEhYCqySYLxdvdt4dy6e)
 
