@@ -183,4 +183,4 @@ I looked through some last-minute code changes, gathered all our resources into 
 
 
 
-## Total:144 Hours
+## Total: 152 Hours
